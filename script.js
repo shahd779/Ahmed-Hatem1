@@ -103,7 +103,7 @@ const formMessage = document.getElementById('formMessage');
 const WHATSAPP_NUMBER = '201008827819';
 
 // 🔴 هام: استبدلي هذا الرابط برابط Google Apps Script الخاص بك
-const GOOGLE_SCRIPT_URL = 'http://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQWxw_galuUnenYEq-RTt7iAS6UI2JNTrd5dKwxKy-FIaOSpSs1y3TabOTV3rpGtTe-mCxPhDPLCtRbD6479rHfq7t0ECl99RcE9L7CUtTfyFjYchWp3xAJLrIFBUwztaXFQk9RUHLZSOtEdQ9Ctazm8mO9XuPC2m_Ssvhg7GWhVL_UGDxlkNIA_g_SOPiK_G2y6f6szx_KJj_oZFf_5spTkL8tvz5U2UoR3q6nY-l52O_h--A1xSaO0PtX6U16Epi5gpm2UhjzZ7u18xleZYGaqX4FOA&lib=Mk0Q7-Dd4kOI_cC5kQiWtl46T9N59c_8b/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxPG4lnsP49bLpS_0cTm07VKJZMaWuyiUVa_YxjQsUs7e7pX2rImQ5IiD-PuoMWv3MdEw/exec';
 
 if (bookingForm) {
     bookingForm.addEventListener('submit', function (e) {
