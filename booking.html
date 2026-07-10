@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حجز موعد - أكاديمية أحمد حاتم للرياضيات</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        .booking-page {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ebf8ff 0%, #e2e8f0 100%);
+            padding: 40px 0 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .booking-wrapper {
+            width: 100%;
+            max-width: 700px;
+        }
+        .booking-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .booking-header h2 {
+            font-size: 34px;
+            color: #1a365d;
+        }
+        .booking-header p {
+            color: #4a5568;
+            font-size: 18px;
+        }
+        .back-home {
+            display: inline-block;
+            margin-top: 20px;
+            color: #2b6cb0;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .back-home:hover {
+            color: #1a4f8a;
+        }
+        .back-home i {
+            margin-left: 8px;
+        }
+        .booking-page-header {
+            background: #1a365d;
+            color: #fff;
+            padding: 16px 0;
+        }
+        .booking-page-header .logo h1 {
+            font-size: 22px;
+            font-weight: 700;
+        }
+        .booking-page-header .logo h1 span {
+            font-weight: 300;
+            font-size: 18px;
+            color: #bee3f8;
+        }
+        .booking-page-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .booking-page-header a {
+            color: #fff;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .booking-page-header a:hover {
+            color: #bee3f8;
+        }
+        .booking-form-page {
+            background: #fff;
+            padding: 40px 45px;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+        @media (max-width: 768px) {
+            .booking-form-page {
+                padding: 24px 18px;
+            }
+            .booking-header h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======== هيدر خاص بصفحة الحجز ======== -->
+    <header class="booking-page-header">
+        <div class="container">
+            <div class="logo">
+                <h1>أكاديمية أحمد حاتم <span>للرياضيات</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="booking.html" class="active-link">احجز الآن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======== صفحة الحجز ======== -->
+    <section class="booking-page">
+        <div class="container booking-wrapper">
+            <div class="booking-header">
+                <h2>📚 احجز موعدك الآن</h2>
+                <p>يرجى تعبئة جميع الحقول المطلوبة</p>
+                <a href="index.html" class="back-home">
+                    <i class="fas fa-arrow-right"></i> العودة للرئيسية
+                </a>
+            </div>
+
+            <!-- ===== نموذج الحجز ===== -->
+            <form id="bookingForm" class="booking-form-page">
+                <div class="form-group">
+                    <label for="studentName"><i class="fas fa-user"></i> اسم الطالب</label>
+                    <input type="text" id="studentName" placeholder="الاسم الكامل للطالب" required />
+                </div>
+                <div class="form-group">
+                    <label for="parentPhone"><i class="fas fa-phone"></i> رقم هاتف ولي الأمر</label>
+                    <input type="tel" id="parentPhone" placeholder="01XXXXXXXXX" required />
+                </div>
+                <div class="form-group">
+                    <label for="school"><i class="fas fa-school"></i> المدرسة</label>
+                    <input type="text" id="school" placeholder="اسم المدرسة" />
+                </div>
+                <div class="form-group">
+                    <label for="grade"><i class="fas fa-book"></i> الصف الدراسي</label>
+                    <select id="grade" required>
+                        <option value="">اختر الصف الدراسي</option>
+                        <option value="الثالث الإعدادي">الثالث الإعدادي</option>
+                        <option value="الأول الثانوي">الأول الثانوي</option>
+                        <option value="الثاني الثانوي">الثاني الثانوي</option>
+                        <option value="الثالث الثانوي (علمي رياضة)">الثالث الثانوي (علمي رياضة)</option>
+                        <option value="الثالث الثانوي (الشعبة الأدبية - إحصاء)">الثالث الثانوي (الشعبة الأدبية - إحصاء)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="group"><i class="fas fa-users"></i> اختر المجموعة</label>
+                    <select id="group" required>
+                        <option value="">اختر الصف أولاً</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-submit">
+                    <i class="fas fa-paper-plane"></i> تأكيد الحجز
+                </button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- ======== تذييل ======== -->
+    <footer>
+        <div class="container">
+            <p>© 2026 أكاديمية أحمد حاتم للرياضيات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
